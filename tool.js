@@ -10,7 +10,13 @@ const getLines = fileName => {
   return res.split('\r\n').filter(line => line.length > 0);
 };
 
+const getMatrix = fileName => {
+  const lines = getLines(fileName);
+  return lines.map(line => line.split(''));
+}
+
 module.exports = {
   getLines,
-  readFile
+  readFile,
+  getMatrix
 };
