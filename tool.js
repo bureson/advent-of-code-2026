@@ -15,8 +15,13 @@ const getMatrix = fileName => {
   return lines.map(line => line.split(''));
 }
 
+const onlyUnique = list => {
+  return list.filter((value, index, self) => self.indexOf(value) === index);
+};
+
 module.exports = {
   getLines,
   readFile,
-  getMatrix
+  getMatrix,
+  onlyUnique
 };
